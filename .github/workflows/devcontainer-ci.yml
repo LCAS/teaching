@@ -3,10 +3,10 @@ on:
   workflow_dispatch:
   pull_request:
     branches:
-      - 2526-devel
+      - 2627-devel
   push:
     branches:
-      - 2526-devel
+      - 2627-devel
 
 jobs:
   build:
